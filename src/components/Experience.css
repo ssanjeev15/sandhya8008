@@ -1,0 +1,133 @@
+.experience {
+  position: relative;
+}
+
+.experience__timeline {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.experience__line {
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--accent), var(--violet), rgba(125, 211, 252, 0.5));
+  opacity: 0.55;
+}
+
+.experience__card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.15rem;
+  align-items: start;
+  padding: 1.75rem 1.5rem 1.75rem 0;
+  margin-bottom: 0.5rem;
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+}
+
+.experience__dot {
+  position: absolute;
+  left: -1.5rem;
+  top: 2rem;
+  width: 14px;
+  height: 14px;
+  margin-left: 3.5px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 0 4px rgba(192, 86, 96, 0.2);
+}
+
+.experience__icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent-muted), rgba(125, 211, 252, 0.2));
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+}
+
+.experience__top h3 {
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.15rem;
+}
+
+.experience__company {
+  font-weight: 700;
+  font-family: 'Syne', sans-serif;
+  letter-spacing: 0.02em;
+  color: var(--violet);
+}
+
+.experience__focus {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  margin-top: 0.35rem;
+}
+
+.experience__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.experience__meta svg {
+  margin-right: 0.35rem;
+  opacity: 0.65;
+  vertical-align: -0.1em;
+}
+
+.experience__bullets {
+  margin: 0 0 1rem 1rem;
+  color: var(--ink-soft);
+}
+
+.experience__bullets li {
+  margin-bottom: 0.5rem;
+}
+
+.experience__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.experience__tags span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 0.38rem 0.7rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(61, 46, 79, 0.09), rgba(192, 86, 96, 0.1));
+  color: var(--violet-deep);
+  border: 1px solid rgba(61, 46, 79, 0.08);
+}
+
+@media (max-width: 600px) {
+  .experience__card {
+    grid-template-columns: 1fr;
+  }
+
+  .experience__timeline {
+    padding-left: 0;
+  }
+
+  .experience__line,
+  .experience__dot {
+    display: none;
+  }
+}

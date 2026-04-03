@@ -1,8 +1,8 @@
 import React from 'react';
 import { 
   FaPython, FaDocker, FaDatabase, FaGitAlt, FaBrain, FaRobot, 
-  FaUsers, FaChartBar, FaTable, FaCubes, FaLayerGroup, 
-  FaNetworkWired, FaProjectDiagram, FaEye, FaComments, FaChartPie
+  FaUsers, FaCubes, FaLayerGroup, 
+  FaNetworkWired, FaProjectDiagram, FaEye, FaComments
 } from 'react-icons/fa';
 import { 
   SiPytorch, SiTensorflow, SiOpencv, SiFastapi, SiMongodb, 

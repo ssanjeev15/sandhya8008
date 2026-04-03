@@ -2,7 +2,6 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import SectionHead from './SectionHead';
-import ProfilePortrait from './ProfilePortrait';
 import './About.css';
 
 const About = () => {
@@ -30,7 +29,6 @@ const About = () => {
             animate={inView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.55 }}
           >
-            <ProfilePortrait size="medium" className="about__portrait" />
             <div className="about__aside-card glass-card">
               <p className="about__aside-title">Currently</p>
               <p className="about__aside-text">
